@@ -1,27 +1,61 @@
-# Mythili G | Data Analyst Portfolio
+<div align="center">
 
-An interactive, wizarding-world-inspired portfolio for **Mythili G**, a Data Analyst in Chennai, India.
+# ✨ Mythili G ✨
+### 🦉 Data Analyst · Chennai, India 🦉
 
-**Live site:** https://mythili-g-analyst.github.io
+*"I keep an ERP's records honest."*
 
-## About me
-BCA graduate (First Class with Distinction, CGPA 8.216/10) with 1 year of experience in SAP S/4HANA (SD & MM) support. I validate master data, reconcile reports and trace data mismatches to the source. Skilled in SQL, MySQL and Excel, with working knowledge of Python (Pandas, NumPy) and Power BI.
+[![Portfolio](https://img.shields.io/badge/🪄_Enter_the_Castle-mythili--g--analyst.github.io-f2b84b?style=for-the-badge&labelColor=0b0e24)](https://mythili-g-analyst.github.io)
 
-## Featured projects
-- **[ControlBreaker](https://github.com/mythili-g-analyst/ControlBreaker):** a MySQL control-testing project that detected all 10 planted procure-to-pay failures with 0 false positives, using 10 SQL rules, a stored procedure and reporting views.
-- **UniEventz:** a college event management system (final year project) with event details, student registration and reporting.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Owl_Post-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mythili-g-data-analyst)
+[![Email](https://img.shields.io/badge/Email-Send_the_Owl-d14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mythilig016@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Spell_Book-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mythili-g-analyst)
 
-## What is in the portfolio
-- A photo frame styled as a stone basin, with skill runes orbiting it
-- A spell dock (Lumos, Accio, Revelio, Patronum, Alohomora) and wand drawing
-- A potion lab for ControlBreaker and an interactive UniEventz demo
-- A timeline of my experience, skills, education and certificates
-- Contact links and a downloadable resume
+✦ ✦ ✦
 
-## Built with
-HTML, CSS and JavaScript. It is a single self-contained `index.html` file with no frameworks or build step.
+</div>
 
-## Contact
-- Email: mythilig016@gmail.com
-- LinkedIn: https://www.linkedin.com/in/mythili-g-data-analyst
-- GitHub: https://github.com/mythili-g-analyst
+## 📜 The Story So Far
+BCA graduate (**First Class with Distinction**, CGPA 8.216/10) with **1 year inside SAP S/4HANA (SD & MM)**. I validate master data, reconcile reports and trace mismatches to the source, then write SQL rules that catch control failures.
+
+## ⚗️ The Potion Lab: ControlBreaker
+A MySQL control-testing project on synthetic data.
+
+| Spell | Result |
+|---|---|
+| 🧪 Planted failures | 10 scenarios worth INR 2,77,925 |
+| 🔮 Standard rules (6) | Found 6 of 10 (25.7% of the value) |
+| ✨ Added rules (4) | Found **10 of 10, 0 false positives** |
+
+👉 [Open the repository](https://github.com/mythili-g-analyst/ControlBreaker)
+
+## 🚪 The Room of Requirement: UniEventz
+My final year project, led as Project Lead: a college event management system with event details, student registration and reporting, built on HTML, CSS, JavaScript and MySQL.
+
+## 📖 My Spell Book (Skills)
+| Branch | Spells |
+|---|---|
+| 🔢 Data | Excel, SQL, data cleaning, validation, trend analysis |
+| 🗄️ Database | MySQL, joins, CTEs, views, stored procedures, ER modelling |
+| 🐍 Python | Pandas, NumPy, Matplotlib |
+| 📊 BI | Power BI, DAX, Tableau |
+| 🏰 Domain | SAP S/4HANA (SD, MM), master data governance, procure-to-pay |
+
+## 🏆 Trophy Hall
+- 🎓 BCA, First Class with Distinction (University of Madras)
+- 🌟 Academic Topper in 5 subjects
+- 📜 SAP Master Data Governance on SAP S/4HANA (SAP Learning, Dec 2026)
+- 📜 Microsoft Power BI and data courses · Cisco Introduction to Data Science
+
+<details>
+<summary>🪄 Tap to reveal how this portfolio works</summary>
+
+A single `index.html` with no frameworks or build step. Try the spell dock (Lumos, Accio, Revelio, Patronum, Alohomora), or switch on the wand and draw a circle.
+
+</details>
+
+<div align="center">
+
+🦉 *Open to Analyst Trainee and Data Analyst roles. Send the owl.* 🦉
+
+</div>
